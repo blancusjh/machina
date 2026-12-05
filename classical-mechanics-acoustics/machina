@@ -1,0 +1,68 @@
+#!/bin/zsh
+set -eu
+
+machina_directory=${0:A:h}
+machina_action=${1:-view}
+if (( $# )); then shift; fi
+
+case "$machina_action" in
+    help|--help|-h)
+        cat <<'USAGE'
+Usage: machina [view|simulate|acoustic|scene-sound|help] [options]
+
+  view       Launch the native Filament window with live scene audio (default).
+  simulate   Run physical evolution without graphics; write CSV to stdout.
+  acoustic   Generate the experimental elastic-plate sound as a WAV.
+  scene-sound Generate scene audio offline with the same physical model.
+  help       Show this help.
+
+Examples:
+  ./machina view
+  ./machina view --view gearing
+  ./machina view --view front --finish crystal
+  ./machina view --audio-capture output/live-scene.wav
+  ./machina view --silent
+  ./machina scene-sound --output output/scene-sound.wav
+  ./machina acoustic --output output/plate.wav --csv output/plate.csv
+  afplay output/plate.wav
+  ./machina simulate > motion.csv
+  ./machina simulate --demo > compound.csv
+
+Use "machina view --help", "machina simulate --help" or "machina acoustic --help" for options.
+USAGE
+        exit 0
+        ;;
+    view)
+        machina_binary="$machina_directory/build/mechanics_viewer"
+        ;;
+    simulate)
+        machina_binary="$machina_directory/build/mechanics_demo"
+        if [[ ! -x "$machina_binary" && -x "$machina_directory/build-core/mechanics_demo" ]]; then
+            machina_binary="$machina_directory/build-core/mechanics_demo"
+        fi
+        ;;
+    acoustic)
+        machina_binary="$machina_directory/build-acoustics/mechanics_plate_sound"
+        ;;
+    scene-sound)
+        machina_binary="$machina_directory/build/mechanics_scene_sound"
+        if [[ ! -x "$machina_binary" ]]; then
+            machina_binary="$machina_directory/build-acoustics/mechanics_scene_sound"
+        fi
+        ;;
+    *)
+        print -u2 "Unknown command: $machina_action. Use ./machina --help."
+        exit 2
+        ;;
+esac
+
+if [[ ! -x "$machina_binary" ]]; then
+    print -u2 "Executable missing: $machina_binary"
+    if [[ "$machina_action" == acoustic || "$machina_action" == scene-sound ]]; then
+        print -u2 "Build in $machina_directory with: cmake --preset acoustics && cmake --build --preset acoustics"
+    else
+        print -u2 "Build in $machina_directory with: cmake --preset desktop && cmake --build --preset desktop"
+    fi
+    exit 1
+fi
+exec "$machina_binary" "$@"

@@ -1,0 +1,6 @@
+/build*/
+/.deps/
+/output/
+/__pycache__/
+*.pyc
+imgui.ini

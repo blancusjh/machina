@@ -1,0 +1,15 @@
+material {
+    name : machinaCrystalEngraving,
+    shadingModel : unlit,
+    blending : transparent,
+    depthWrite : false,
+    requires : [ uv0 ],
+    parameters : [ { type : sampler2d, name : engraving } ]
+}
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        float alpha = clamp(texture(materialParams_engraving,getUV0()).r*1.6,0.0,1.0)*0.8;
+        material.baseColor = vec4(vec3(0.68,0.80,0.94)*alpha,alpha);
+    }
+}

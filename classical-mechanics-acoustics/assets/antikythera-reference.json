@@ -1,0 +1,1464 @@
+{
+  "arbors": [
+    {
+      "name": "B",
+      "body": 0,
+      "inertia": 0.0003464115146754296,
+      "mass": 0.1424815296557054,
+      "local": [
+        0,
+        0
+      ],
+      "centre": [
+        0,
+        0
+      ],
+      "carrier": null
+    },
+    {
+      "name": "A",
+      "body": 1,
+      "inertia": 0.0000010381811960225343,
+      "mass": 0.010713737738044724,
+      "local": [
+        68.31208385051652,
+        -39.43999999999999
+      ],
+      "centre": [
+        68.31208385051652,
+        -39.43999999999999
+      ],
+      "carrier": null
+    },
+    {
+      "name": "C",
+      "body": 2,
+      "inertia": 7.986462972452355e-7,
+      "mass": 0.012952158192219999,
+      "local": [
+        14.25941903850403,
+        -21.140458100153573
+      ],
+      "centre": [
+        14.25941903850403,
+        -21.140458100153573
+      ],
+      "carrier": null
+    },
+    {
+      "name": "D",
+      "body": 3,
+      "inertia": 0.000019701552349582935,
+      "mass": 0.03264631559071311,
+      "local": [
+        6.69727,
+        -37.4749
+      ],
+      "centre": [
+        6.69727,
+        -37.4749
+      ],
+      "carrier": null
+    },
+    {
+      "name": "E",
+      "body": 4,
+      "inertia": 7.883896255497956e-7,
+      "mass": 0.012178069762375475,
+      "local": [
+        -15.5,
+        -4.5
+      ],
+      "centre": [
+        -15.5,
+        -4.5
+      ],
+      "carrier": null
+    },
+    {
+      "name": "E3",
+      "body": 5,
+      "inertia": 0.00032369865230604097,
+      "mass": 0.16934900047906096,
+      "local": [
+        -15.5,
+        -4.5
+      ],
+      "centre": [
+        -15.5,
+        -4.5
+      ],
+      "carrier": null
+    },
+    {
+      "name": "K1",
+      "body": 6,
+      "inertia": 6.751515466696823e-7,
+      "mass": 0.008639379797371931,
+      "local": [
+        1.5308084989341915e-15,
+        25
+      ],
+      "centre": [
+        -15.499999999999998,
+        20.5
+      ],
+      "carrier": 5
+    },
+    {
+      "name": "K2",
+      "body": 7,
+      "inertia": 6.777674888415795e-7,
+      "mass": 0.008656105636659644,
+      "local": [
+        1.1,
+        25
+      ],
+      "centre": [
+        -14.4,
+        20.5
+      ],
+      "carrier": 5
+    },
+    {
+      "name": "E6",
+      "body": 8,
+      "inertia": 7.950215834205013e-7,
+      "mass": 0.012256999136204266,
+      "local": [
+        -15.5,
+        -4.5
+      ],
+      "centre": [
+        -15.5,
+        -4.5
+      ],
+      "carrier": null
+    },
+    {
+      "name": "B3",
+      "body": 9,
+      "inertia": 1.1745409457892175e-7,
+      "mass": 0.0036008934995446214,
+      "local": [
+        0,
+        0
+      ],
+      "centre": [
+        0,
+        0
+      ],
+      "carrier": null
+    },
+    {
+      "name": "L",
+      "body": 10,
+      "inertia": 0.0000010774892997014999,
+      "mass": 0.014697312911289128,
+      "local": [
+        -11.1662,
+        22.92523
+      ],
+      "centre": [
+        -11.1662,
+        22.92523
+      ],
+      "carrier": null
+    },
+    {
+      "name": "M",
+      "body": 11,
+      "inertia": 0.000006493328880065648,
+      "mass": 0.021017304950787064,
+      "local": [
+        -2.95202,
+        59.25827
+      ],
+      "centre": [
+        -2.95202,
+        59.25827
+      ],
+      "carrier": null
+    },
+    {
+      "name": "N",
+      "body": 12,
+      "inertia": 0.0000019977441565703365,
+      "mass": 0.02171248930675514,
+      "local": [
+        0,
+        76
+      ],
+      "centre": [
+        0,
+        76
+      ],
+      "carrier": null
+    },
+    {
+      "name": "O",
+      "body": 13,
+      "inertia": 0.000001399779527174253,
+      "mass": 0.012440706908215582,
+      "local": [
+        -26.509502770822014,
+        63.63841584408455
+      ],
+      "centre": [
+        -26.509502770822014,
+        63.63841584408455
+      ],
+      "carrier": null
+    },
+    {
+      "name": "P",
+      "body": 14,
+      "inertia": 0.0000014020188544177317,
+      "mass": 0.012938335184544205,
+      "local": [
+        18.340267513758857,
+        79.89834420283299
+      ],
+      "centre": [
+        18.340267513758857,
+        79.89834420283299
+      ],
+      "carrier": null
+    },
+    {
+      "name": "Q",
+      "body": 15,
+      "inertia": 0.000001399779527174253,
+      "mass": 0.012440706908215582,
+      "local": [
+        26.287372864010273,
+        63.747693548695075
+      ],
+      "centre": [
+        26.287372864010273,
+        63.747693548695075
+      ],
+      "carrier": null
+    },
+    {
+      "name": "F",
+      "body": 16,
+      "inertia": 9.397844972352292e-7,
+      "mass": 0.012817383867380997,
+      "local": [
+        9.54844,
+        -59.29633
+      ],
+      "centre": [
+        9.54844,
+        -59.29633
+      ],
+      "carrier": null
+    },
+    {
+      "name": "G",
+      "body": 17,
+      "inertia": 9.357428873737712e-7,
+      "mass": 0.011459273363234131,
+      "local": [
+        0,
+        -78
+      ],
+      "centre": [
+        0,
+        -78
+      ],
+      "carrier": null
+    },
+    {
+      "name": "H",
+      "body": 18,
+      "inertia": 0.0000014052466347022774,
+      "mass": 0.013218251089979056,
+      "local": [
+        14.350374518353943,
+        -91.93078429891791
+      ],
+      "centre": [
+        14.350374518353943,
+        -91.93078429891791
+      ],
+      "carrier": null
+    },
+    {
+      "name": "I",
+      "body": 19,
+      "inertia": 0.000001399779527174253,
+      "mass": 0.012440706908215582,
+      "local": [
+        -0.0024357346414589642,
+        -103.99558176267627
+      ],
+      "centre": [
+        -0.0024357346414589642,
+        -103.99558176267627
+      ],
+      "carrier": null
+    }
+  ],
+  "gears": [
+    {
+      "name": "b1",
+      "body": 0,
+      "teeth": 224,
+      "module": 0.58,
+      "thickness": 2,
+      "layer": 0,
+      "spokes": 4,
+      "phase": 0,
+      "centre": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "a1",
+      "body": 1,
+      "teeth": 48,
+      "module": 0.58,
+      "thickness": 2,
+      "layer": 0,
+      "spokes": 0,
+      "phase": 0.10908307824964629,
+      "centre": [
+        68.31208385051652,
+        -39.43999999999999
+      ]
+    },
+    {
+      "name": "b2",
+      "body": 0,
+      "teeth": 64,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 1,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "c1",
+      "body": 2,
+      "teeth": 38,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 1,
+      "spokes": 0,
+      "phase": 0.4354137186554259,
+      "centre": [
+        14.25941903850403,
+        -21.140458100153573
+      ]
+    },
+    {
+      "name": "c2",
+      "body": 2,
+      "teeth": 48,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 2,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        14.25941903850403,
+        -21.140458100153573
+      ]
+    },
+    {
+      "name": "d1",
+      "body": 3,
+      "teeth": 24,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 2,
+      "spokes": 0,
+      "phase": -3.0024264700658105,
+      "centre": [
+        6.69727,
+        -37.4749
+      ]
+    },
+    {
+      "name": "d2",
+      "body": 3,
+      "teeth": 127,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 3,
+      "spokes": 4,
+      "phase": 0,
+      "centre": [
+        6.69727,
+        -37.4749
+      ]
+    },
+    {
+      "name": "e2",
+      "body": 4,
+      "teeth": 32,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 3,
+      "spokes": 0,
+      "phase": 13.792207832511735,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "e5",
+      "body": 4,
+      "teeth": 50,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 6,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "k1",
+      "body": 6,
+      "teeth": 50,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 6,
+      "spokes": 0,
+      "phase": 6.220353454107791,
+      "centre": [
+        -15.499999999999998,
+        20.5
+      ]
+    },
+    {
+      "name": "k2",
+      "body": 7,
+      "teeth": 50,
+      "module": 0.5004837659704858,
+      "thickness": 2,
+      "layer": 7,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -14.4,
+        20.5
+      ]
+    },
+    {
+      "name": "e6",
+      "body": 8,
+      "teeth": 50,
+      "module": 0.5004837659704858,
+      "thickness": 2,
+      "layer": 7,
+      "spokes": 0,
+      "phase": -0.1507751296138675,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "e1",
+      "body": 8,
+      "teeth": 32,
+      "module": 0.5043753872365304,
+      "thickness": 2,
+      "layer": 4,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "b3",
+      "body": 9,
+      "teeth": 32,
+      "module": 0.5043753872365304,
+      "thickness": 2,
+      "layer": 4,
+      "spokes": 0,
+      "phase": 3.608527788104287,
+      "centre": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "l1",
+      "body": 10,
+      "teeth": 38,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 1,
+      "spokes": 0,
+      "phase": 8.491886951089896,
+      "centre": [
+        -11.1662,
+        22.92523
+      ]
+    },
+    {
+      "name": "l2",
+      "body": 10,
+      "teeth": 53,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 5,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -11.1662,
+        22.92523
+      ]
+    },
+    {
+      "name": "m1",
+      "body": 11,
+      "teeth": 96,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 5,
+      "spokes": 4,
+      "phase": 5.201780705493927,
+      "centre": [
+        -2.95202,
+        59.25827
+      ]
+    },
+    {
+      "name": "m2",
+      "body": 11,
+      "teeth": 15,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 9,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -2.95202,
+        59.25827
+      ]
+    },
+    {
+      "name": "m3",
+      "body": 11,
+      "teeth": 27,
+      "module": 0.519850365884541,
+      "thickness": 2,
+      "layer": 8,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        -2.95202,
+        59.25827
+      ]
+    },
+    {
+      "name": "e3",
+      "body": 5,
+      "teeth": 223,
+      "module": 0.519850365884541,
+      "thickness": 2,
+      "layer": 8,
+      "spokes": 4,
+      "phase": 1.1486725064429593,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "e4",
+      "body": 5,
+      "teeth": 188,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 13,
+      "spokes": 4,
+      "phase": 0,
+      "centre": [
+        -15.5,
+        -4.5
+      ]
+    },
+    {
+      "name": "n1",
+      "body": 12,
+      "teeth": 53,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 9,
+      "spokes": 0,
+      "phase": 4.873749512923378,
+      "centre": [
+        0,
+        76
+      ]
+    },
+    {
+      "name": "n2",
+      "body": 12,
+      "teeth": 57,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 10,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        0,
+        76
+      ]
+    },
+    {
+      "name": "n3",
+      "body": 12,
+      "teeth": 15,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 11,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        0,
+        76
+      ]
+    },
+    {
+      "name": "o1",
+      "body": 13,
+      "teeth": 60,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 10,
+      "spokes": 0,
+      "phase": -2.1860248881228985,
+      "centre": [
+        -26.509502770822014,
+        63.63841584408455
+      ]
+    },
+    {
+      "name": "p1",
+      "body": 14,
+      "teeth": 60,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 11,
+      "spokes": 0,
+      "phase": 3.3510321638291125,
+      "centre": [
+        18.340267513758857,
+        79.89834420283299
+      ]
+    },
+    {
+      "name": "p2",
+      "body": 14,
+      "teeth": 12,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 12,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        18.340267513758857,
+        79.89834420283299
+      ]
+    },
+    {
+      "name": "q1",
+      "body": 15,
+      "teeth": 60,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 12,
+      "spokes": 0,
+      "phase": 1.7530087007031045,
+      "centre": [
+        26.287372864010273,
+        63.747693548695075
+      ]
+    },
+    {
+      "name": "f1",
+      "body": 16,
+      "teeth": 53,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 13,
+      "spokes": 0,
+      "phase": -2.110723790964262,
+      "centre": [
+        9.54844,
+        -59.29633
+      ]
+    },
+    {
+      "name": "f2",
+      "body": 16,
+      "teeth": 30,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 14,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        9.54844,
+        -59.29633
+      ]
+    },
+    {
+      "name": "g1",
+      "body": 17,
+      "teeth": 54,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 14,
+      "spokes": 0,
+      "phase": -0.09430154882093526,
+      "centre": [
+        0,
+        -78
+      ]
+    },
+    {
+      "name": "g2",
+      "body": 17,
+      "teeth": 20,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 15,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        0,
+        -78
+      ]
+    },
+    {
+      "name": "h1",
+      "body": 18,
+      "teeth": 60,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 15,
+      "spokes": 0,
+      "phase": 2.061815623022634,
+      "centre": [
+        14.350374518353943,
+        -91.93078429891791
+      ]
+    },
+    {
+      "name": "h2",
+      "body": 18,
+      "teeth": 15,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 16,
+      "spokes": 0,
+      "phase": 0,
+      "centre": [
+        14.350374518353943,
+        -91.93078429891791
+      ]
+    },
+    {
+      "name": "i1",
+      "body": 19,
+      "teeth": 60,
+      "module": 0.5,
+      "thickness": 2,
+      "layer": 16,
+      "spokes": 0,
+      "phase": 0.035997415822383104,
+      "centre": [
+        -0.0024357346414589642,
+        -103.99558176267627
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "first": 0,
+      "second": 1,
+      "carrier": null,
+      "ra": 0.06495999999999999,
+      "rb": 0.013919999999999998
+    },
+    {
+      "first": 0,
+      "second": 2,
+      "carrier": null,
+      "ra": 0.016,
+      "rb": 0.0095
+    },
+    {
+      "first": 2,
+      "second": 3,
+      "carrier": null,
+      "ra": 0.012,
+      "rb": 0.006
+    },
+    {
+      "first": 3,
+      "second": 4,
+      "carrier": null,
+      "ra": 0.03175,
+      "rb": 0.008
+    },
+    {
+      "first": 4,
+      "second": 6,
+      "carrier": 5,
+      "ra": 0.0125,
+      "rb": 0.0125
+    },
+    {
+      "first": 7,
+      "second": 8,
+      "carrier": 5,
+      "ra": 0.012512094149262146,
+      "rb": 0.012512094149262146
+    },
+    {
+      "first": 8,
+      "second": 9,
+      "carrier": null,
+      "ra": 0.008070006195784487,
+      "rb": 0.008070006195784487
+    },
+    {
+      "first": 0,
+      "second": 10,
+      "carrier": null,
+      "ra": 0.016,
+      "rb": 0.0095
+    },
+    {
+      "first": 10,
+      "second": 11,
+      "carrier": null,
+      "ra": 0.01325,
+      "rb": 0.024
+    },
+    {
+      "first": 11,
+      "second": 5,
+      "carrier": null,
+      "ra": 0.007017979939441304,
+      "rb": 0.057963315796126326
+    },
+    {
+      "first": 11,
+      "second": 12,
+      "carrier": null,
+      "ra": 0.00375,
+      "rb": 0.01325
+    },
+    {
+      "first": 12,
+      "second": 13,
+      "carrier": null,
+      "ra": 0.01425,
+      "rb": 0.015
+    },
+    {
+      "first": 12,
+      "second": 14,
+      "carrier": null,
+      "ra": 0.00375,
+      "rb": 0.015
+    },
+    {
+      "first": 14,
+      "second": 15,
+      "carrier": null,
+      "ra": 0.003,
+      "rb": 0.015
+    },
+    {
+      "first": 5,
+      "second": 16,
+      "carrier": null,
+      "ra": 0.047,
+      "rb": 0.01325
+    },
+    {
+      "first": 16,
+      "second": 17,
+      "carrier": null,
+      "ra": 0.0075,
+      "rb": 0.0135
+    },
+    {
+      "first": 17,
+      "second": 18,
+      "carrier": null,
+      "ra": 0.005,
+      "rb": 0.015
+    },
+    {
+      "first": 18,
+      "second": 19,
+      "carrier": null,
+      "ra": 0.00375,
+      "rb": 0.015
+    }
+  ],
+  "pinslots": [
+    {
+      "pin": 6,
+      "slot": 7,
+      "carrier": 5,
+      "radius": 0.01,
+      "offset": 0.001099999999999998,
+      "orientation": 0
+    }
+  ],
+  "dials": [
+    {
+      "name": "sun",
+      "body": 0,
+      "sign": 1
+    },
+    {
+      "name": "moon",
+      "body": 9,
+      "sign": 1
+    },
+    {
+      "name": "carrier",
+      "body": 5,
+      "sign": -1
+    },
+    {
+      "name": "metonic",
+      "body": 12,
+      "sign": -1
+    },
+    {
+      "name": "games",
+      "body": 13,
+      "sign": 1
+    },
+    {
+      "name": "callippic",
+      "body": 15,
+      "sign": -1
+    },
+    {
+      "name": "saros",
+      "body": 17,
+      "sign": -1
+    },
+    {
+      "name": "exeligmos",
+      "body": 19,
+      "sign": -1
+    }
+  ],
+  "drive": 1,
+  "forward": -1,
+  "mean_rates": [
+    -0.21428571421624049,
+    1,
+    0.36090224321530684,
+    -0.721804461801993,
+    2.8646614559811567,
+    0.024124211852023295,
+    -2.81641303050277,
+    -2.816413029165565,
+    2.8646614521519247,
+    -2.8646614518231366,
+    0.36090225541243026,
+    -0.19924812011370197,
+    0.0563909773809749,
+    -0.05357142850318135,
+    -0.014097744343713338,
+    0.0028195488684494533,
+    -0.08557267599132454,
+    0.04754037554341922,
+    -0.015846791845842194,
+    0.003961697961039715
+  ],
+  "warnings": [],
+  "specification": "# Machina Antikytherensis (the Antikythera mechanism)\n# Gearing after Freeth et al., Nature 444 (2006). Units: mm and degrees.\n# Seen from the front: x to the right, y up. Planes (layers) run from\n# the front plate (0) to the back plate (16); the main plate sits\n# between planes 8 and 9. The case is about 200 x 330 x 100 mm.\n\n# Main drive: the crank, through a contrate wheel, turns a1,\n# and a1 turns the four-spoked wheel b1 once a year\narbor B at 0 0\ngear b1 on B teeth 224 module 0.58 layer 0 spokes 4\narbor A\ngear a1 on A teeth 48 meshes b1 at -30\ndrive A\n\n# Sidereal Moon: b2 > c > d > e gives 254 sidereal months in 19 years\ngear b2 on B teeth 64 module 0.5 layer 1\narbor C\ngear c1 on C teeth 38 meshes b2 at 304\ngear c2 on C teeth 48 module 0.5 layer 2\narbor D at 6.69727 -37.47490\ngear d1 on D teeth 24 meshes c2\ngear d2 on D teeth 127 module 0.5 layer 3\narbor E at -15.5 -4.5\ngear e2 on E teeth 32 meshes d2\ngear e5 on E teeth 50 module 0.5 layer 6\n\n# Lunar anomaly: the turntable e3 carries k1 and k2, axes 1.1 mm apart.\n# A pin on k1 drives a slot in k2, so the Moon speeds up and slows down.\narbor E3 with E\narbor K1 on E3\ngear k1 on K1 teeth 50 meshes e5 at 90\narbor K2 on E3 at 1.1 25\ngear k2 on K2 teeth 50 module auto layer 7\narbor E6 with E\ngear e6 on E6 teeth 50 meshes k2\npinslot k1 k2 pin 10\ngear e1 on E6 teeth 32 module auto layer 4\narbor B3 with B\ngear b3 on B3 teeth 32 meshes e1\n\n# Metonic train: 235 lunations in 19 years on a five-turn spiral\narbor L at -11.16620 22.92523\ngear l1 on L teeth 38 meshes b2\ngear l2 on L teeth 53 module 0.5 layer 5\narbor M at -2.95202 59.25827\ngear m1 on M teeth 96 meshes l2\ngear m2 on M teeth 15 module 0.5 layer 9\ngear m3 on M teeth 27 module auto layer 8\ngear e3 on E3 teeth 223 meshes m3 spokes 4\ngear e4 on E3 teeth 188 module 0.5 layer 13 spokes 4\narbor N at 0 76\ngear n1 on N teeth 53 meshes m2\ngear n2 on N teeth 57 module 0.5 layer 10\ngear n3 on N teeth 15 module 0.5 layer 11\n\n# Games dial: one turn in four years\narbor O\ngear o1 on O teeth 60 meshes n2 at 205\n\n# Callippic dial: one turn in 76 years\narbor P\ngear p1 on P teeth 60 meshes n3 at 12\ngear p2 on P teeth 12 module 0.5 layer 12\narbor Q\ngear q1 on Q teeth 60 meshes p2 at -63.8\n\n# Saros train from e4: 223 lunations on a four-turn spiral\narbor F at 9.54844 -59.29633\ngear f1 on F teeth 53 meshes e4\ngear f2 on F teeth 30 module 0.5 layer 14\narbor G at 0 -78\ngear g1 on G teeth 54 meshes f2\ngear g2 on G teeth 20 module 0.5 layer 15\n\n# Exeligmos dial: one turn per three Saros\narbor H\ngear h1 on H teeth 60 meshes g2 at -44.15\ngear h2 on H teeth 15 module 0.5 layer 16\narbor I\ngear i1 on I teeth 60 meshes h2 at -139.95\n\n# Pointers\ndial sun B\ndial moon B3\ndial carrier E3\ndial metonic N\ndial games O\ndial callippic Q\ndial saros G\ndial exeligmos I\ncalendar sun days 365.2422\n",
+  "plates": {
+    "zodiac": [
+      [
+        "ΚΡΙΟΣ",
+        [
+          "Aries, the Ram",
+          "Aries",
+          "Aries, el Carnero"
+        ]
+      ],
+      [
+        "ΤΑΥΡΟΣ",
+        [
+          "Taurus, the Bull",
+          "Taurus",
+          "Tauro, el Toro"
+        ]
+      ],
+      [
+        "ΔΙΔΥΜΟΙ",
+        [
+          "Gemini, the Twins",
+          "Gemini",
+          "Géminis, los Gemelos"
+        ]
+      ],
+      [
+        "ΚΑΡΚΙΝΟΣ",
+        [
+          "Cancer, the Crab",
+          "Cancer",
+          "Cáncer, el Cangrejo"
+        ]
+      ],
+      [
+        "ΛΕΩΝ",
+        [
+          "Leo, the Lion",
+          "Leo",
+          "Leo, el León"
+        ]
+      ],
+      [
+        "ΠΑΡΘΕΝΟΣ",
+        [
+          "Virgo, the Maiden",
+          "Virgo",
+          "Virgo, la Doncella"
+        ]
+      ],
+      [
+        "ΧΗΛΑΙ",
+        [
+          "the Claws, Libra",
+          "Chelae, id est Libra",
+          "las Pinzas, Libra"
+        ]
+      ],
+      [
+        "ΣΚΟΡΠΙΟΣ",
+        [
+          "Scorpio, the Scorpion",
+          "Scorpius",
+          "Escorpio, el Escorpión"
+        ]
+      ],
+      [
+        "ΤΟΞΟΤΗΣ",
+        [
+          "Sagittarius, the Archer",
+          "Sagittarius",
+          "Sagitario, el Arquero"
+        ]
+      ],
+      [
+        "ΑΙΓΟΚΕΡΩΣ",
+        [
+          "Capricorn, the Goat-horned",
+          "Capricornus",
+          "Capricornio, el de cuernos de cabra"
+        ]
+      ],
+      [
+        "ΥΔΡΟΧΟΟΣ",
+        [
+          "Aquarius, the Water-pourer",
+          "Aquarius",
+          "Acuario, el Aguador"
+        ]
+      ],
+      [
+        "ΙΧΘΥΕΣ",
+        [
+          "Pisces, the Fishes",
+          "Pisces",
+          "Piscis, los Peces"
+        ]
+      ]
+    ],
+    "egypt": [
+      [
+        "ΘΩΘ",
+        "Thoth"
+      ],
+      [
+        "ΦΑΩΦΙ",
+        "Phaophi"
+      ],
+      [
+        "ΑΘΥΡ",
+        "Hathyr"
+      ],
+      [
+        "ΧΟΙΑΚ",
+        "Choiak"
+      ],
+      [
+        "ΤΥΒΙ",
+        "Tybi"
+      ],
+      [
+        "ΜΕΧΙΡ",
+        "Mechir"
+      ],
+      [
+        "ΦΑΜΕΝΩΘ",
+        "Phamenoth"
+      ],
+      [
+        "ΦΑΡΜΟΥΘΙ",
+        "Pharmouthi"
+      ],
+      [
+        "ΠΑΧΩΝ",
+        "Pachon"
+      ],
+      [
+        "ΠΑΥΝΙ",
+        "Payni"
+      ],
+      [
+        "ΕΠΙΦΙ",
+        "Epiphi"
+      ],
+      [
+        "ΜΕΣΟΡΗ",
+        "Mesore"
+      ],
+      [
+        "ΕΠΑΓΟΜΕΝΑΙ",
+        [
+          "the five added days",
+          "quinque dies additi",
+          "los cinco días añadidos"
+        ]
+      ]
+    ],
+    "months": [
+      [
+        "ΦΟΙΝΙΚΑΙΟΣ",
+        "Phoinikaios"
+      ],
+      [
+        "ΚΡΑΝΕΙΟΣ",
+        "Kraneios"
+      ],
+      [
+        "ΛΑΝΟΤΡΟΠΙΟΣ",
+        "Lanotropios"
+      ],
+      [
+        "ΜΑΧΑΝΕΥΣ",
+        "Machaneus"
+      ],
+      [
+        "ΔΩΔΕΚΑΤΕΥΣ",
+        "Dodekateus"
+      ],
+      [
+        "ΕΥΚΛΕΙΟΣ",
+        "Eukleios"
+      ],
+      [
+        "ΑΡΤΕΜΙΣΙΟΣ",
+        "Artemisios"
+      ],
+      [
+        "ΨΥΔΡΕΥΣ",
+        "Psydreus"
+      ],
+      [
+        "ΓΑΜΕΙΛΙΟΣ",
+        "Gameilios"
+      ],
+      [
+        "ΑΓΡΙΑΝΙΟΣ",
+        "Agrianios"
+      ],
+      [
+        "ΠΑΝΑΜΟΣ",
+        "Panamos"
+      ],
+      [
+        "ΑΠΕΛΛΑΙΟΣ",
+        "Apellaios"
+      ]
+    ],
+    "games": [
+      [
+        [
+          "ΙΣΘΜΙΑ",
+          [
+            "Isthmian Games",
+            "Ludi Isthmii",
+            "Juegos Ístmicos"
+          ]
+        ],
+        [
+          "ΟΛΥΜΠΙΑ",
+          [
+            "Olympic Games",
+            "Ludi Olympii",
+            "Juegos Olímpicos"
+          ]
+        ]
+      ],
+      [
+        [
+          "ΝΕΜΕΑ",
+          [
+            "Nemean Games",
+            "Ludi Nemei",
+            "Juegos Nemeos"
+          ]
+        ],
+        [
+          "ΝΑΑ",
+          [
+            "Naan Games, Dodona",
+            "Ludi Naii, Dodonae",
+            "Juegos Naios, Dodona"
+          ]
+        ]
+      ],
+      [
+        [
+          "ΙΣΘΜΙΑ",
+          [
+            "Isthmian Games",
+            "Ludi Isthmii",
+            "Juegos Ístmicos"
+          ]
+        ],
+        [
+          "ΠΥΘΙΑ",
+          [
+            "Pythian Games",
+            "Ludi Pythii",
+            "Juegos Píticos"
+          ]
+        ]
+      ],
+      [
+        [
+          "ΝΕΜΕΑ",
+          [
+            "Nemean Games",
+            "Ludi Nemei",
+            "Juegos Nemeos"
+          ]
+        ],
+        [
+          "ΑΛΙΕΙΑ",
+          [
+            "Halieia, Rhodes",
+            "Halieia, Rhodi",
+            "Halieia, Rodas"
+          ]
+        ]
+      ]
+    ],
+    "numbers": [
+      "Α",
+      "Β",
+      "Γ",
+      "Δ"
+    ],
+    "exeligmos": [
+      [
+        "",
+        [
+          "no correction",
+          "nulla correctio",
+          "sin corrección"
+        ]
+      ],
+      [
+        "Η",
+        [
+          "8 hours",
+          "octo horae",
+          "8 horas"
+        ]
+      ],
+      [
+        "Κ",
+        [
+          "20 hours",
+          "viginti horae",
+          "20 horas"
+        ]
+      ]
+    ],
+    "top": [
+      [
+        "Α",
+        "ΑΙΓΟΚΕΡΩΣ ΑΡΧΕΤΑΙ ΑΝΑΤΕΛΛΕΙΝ",
+        [
+          "Capricorn begins to rise",
+          "Capricornus oriri incipit",
+          "Capricornio comienza a salir"
+        ]
+      ],
+      [
+        "Β",
+        "ΤΡΟΠΑΙ ΧΕΙΜΕΡΙΝΑΙ",
+        [
+          "winter solstice",
+          "solstitium hibernum",
+          "solsticio de invierno"
+        ]
+      ],
+      [
+        "Γ",
+        "ΛΥΡΑ ΕΠΙΤΕΛΛΕΙ ΕΣΠΕΡΙΑ",
+        [
+          "the Lyre rises in the evening",
+          "Lyra vesperi oritur",
+          "la Lira sale al anochecer"
+        ]
+      ],
+      [
+        "Δ",
+        "ΥΔΡΟΧΟΟΣ ΑΡΧΕΤΑΙ ΑΝΑΤΕΛΛΕΙΝ",
+        [
+          "Aquarius begins to rise",
+          "Aquarius oriri incipit",
+          "Acuario comienza a salir"
+        ]
+      ],
+      [
+        "Ε",
+        "ΚΡΙΟΣ ΑΡΧΕΤΑΙ ΕΠΙΤΕΛΛΕΙΝ",
+        [
+          "Aries begins to rise",
+          "Aries oriri incipit",
+          "Aries comienza a salir"
+        ]
+      ],
+      [
+        "Ζ",
+        "ΙΣΗΜΕΡΙΑ ΕΑΡΙΝΗ",
+        [
+          "the spring equinox",
+          "aequinoctium vernum",
+          "el equinoccio de primavera"
+        ]
+      ],
+      [
+        "Η",
+        "ΠΛΕΙΑΣ ΕΠΙΤΕΛΛΕΙ ΕΩΙΑ",
+        [
+          "the Pleiades rise at dawn",
+          "Vergiliae mane oriuntur",
+          "las Pléyades salen al alba"
+        ]
+      ],
+      [
+        "Θ",
+        "ΥΑΔΕΣ ΔΥΝΟΥΣΙΝ ΕΣΠΕΡΙΑΙ",
+        [
+          "the Hyades set in the evening",
+          "Suculae vesperi occidunt",
+          "las Híades se ponen al anochecer"
+        ]
+      ]
+    ],
+    "bottom": [
+      [
+        "Ι",
+        "ΚΑΡΚΙΝΟΣ ΑΡΧΕΤΑΙ ΕΠΙΤΕΛΛΕΙΝ",
+        [
+          "Cancer begins to rise",
+          "Cancer oriri incipit",
+          "Cáncer comienza a salir"
+        ]
+      ],
+      [
+        "Κ",
+        "ΤΡΟΠΑΙ ΘΕΡΙΝΑΙ",
+        [
+          "summer solstice",
+          "solstitium aestivum",
+          "solsticio de verano"
+        ]
+      ],
+      [
+        "Λ",
+        "ΩΡΙΩΝ ΕΠΙΤΕΛΛΕΙ ΕΩΙΟΣ",
+        [
+          "Orion rises at dawn",
+          "Orion mane oritur",
+          "Orión sale al alba"
+        ]
+      ],
+      [
+        "Μ",
+        "ΚΥΩΝ ΕΠΙΤΕΛΛΕΙ ΕΩΙΟΣ",
+        [
+          "the Dog Star rises at dawn",
+          "Canicula mane oritur",
+          "la estrella del Perro sale al alba"
+        ]
+      ],
+      [
+        "Ν",
+        "ΧΗΛΑΙ ΑΡΧΟΝΤΑΙ ΕΠΙΤΕΛΛΕΙΝ",
+        [
+          "the Claws begin to rise",
+          "Chelae oriri incipiunt",
+          "las Pinzas comienzan a salir"
+        ]
+      ],
+      [
+        "Ξ",
+        "ΙΣΗΜΕΡΙΑ ΜΕΤΟΠΩΡΙΝΗ",
+        [
+          "the autumn equinox",
+          "aequinoctium autumnale",
+          "el equinoccio de otoño"
+        ]
+      ],
+      [
+        "Ο",
+        "ΑΡΚΤΟΥΡΟΣ ΕΠΙΤΕΛΛΕΙ ΕΣΠΕΡΙΟΣ",
+        [
+          "Arcturus rises in the evening",
+          "Arcturus vesperi oritur",
+          "Arturo sale al anochecer"
+        ]
+      ],
+      [
+        "Π",
+        "ΠΛΕΙΑΣ ΔΥΝΕΙ ΕΩΙΑ",
+        [
+          "the Pleiades set at dawn",
+          "Vergiliae mane occidunt",
+          "las Pléyades se ponen al alba"
+        ]
+      ]
+    ]
+  }
+}

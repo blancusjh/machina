@@ -1,0 +1,47 @@
+material {
+    name : machinaBronze,
+    shadingModel : lit,
+    requires : [ uv0 ],
+    parameters : [
+        { type : float3, name : baseColor },
+        { type : float, name : roughness },
+        { type : float, name : metallic },
+        { type : float, name : patina },
+        { type : sampler2d, name : engraving },
+        { type : float, name : engraved },
+        { type : float, name : surfaceKind },
+        { type : float, name : clean }
+    ]
+}
+fragment {
+    float hash21(vec2 p) {
+        return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+    }
+    float noise21(vec2 p) {
+        vec2 i = floor(p), f = fract(p);
+        vec2 u = f * f * (3.0 - 2.0 * f);
+        return mix(mix(hash21(i), hash21(i + vec2(1,0)), u.x),
+                   mix(hash21(i + vec2(0,1)), hash21(i + vec2(1,1)), u.x), u.y);
+    }
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        vec2 uv = getUV0();
+        float broad = noise21(uv * 12.0);
+        float footprint = max(length(dFdx(uv)), length(dFdy(uv))) * 380.0;
+        float grain = mix(noise21(uv * 380.0), 0.5, smoothstep(0.3, 1.5, footprint));
+        float oxidation = smoothstep(0.65, 0.90, broad) * materialParams.patina;
+        float mark = clamp(texture(materialParams_engraving, uv).r * 2.4, 0.0, 1.0) * materialParams.engraved;
+        vec3 bronze = materialParams.baseColor * (0.96 + 0.08 * broad + 0.015 * grain);
+        if (materialParams.surfaceKind > 0.5 && materialParams.surfaceKind < 1.5) {
+            float wood = sin(uv.y * 180.0 + 6.0 * noise21(vec2(uv.x * 3.0, uv.y * 0.4)));
+            bronze = materialParams.baseColor * (0.9 + 0.15 * wood + 0.08 * broad);
+        } else if (materialParams.surfaceKind > 1.5) {
+            bronze = materialParams.baseColor * (0.98 + 0.04 * broad);
+        }
+        vec3 surface = mix(bronze, vec3(0.065, 0.12, 0.09), oxidation);
+        surface = mix(surface, materialParams.baseColor, materialParams.clean);
+        material.baseColor = vec4(mix(surface, vec3(0.024, 0.017, 0.009), mark * 0.88), 1.0);
+        material.metallic = materialParams.metallic * (1.0 - 0.7 * oxidation * (1.0-materialParams.clean)) * (1.0 - 0.65 * mark);
+        material.roughness = clamp(materialParams.roughness + (1.0-materialParams.clean) * (0.1 * (grain - 0.5) + 0.25 * oxidation), 0.08, 1.0);
+    }
+}

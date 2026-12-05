@@ -1,0 +1,28 @@
+material {
+    name : machinaCrystal,
+    shadingModel : lit,
+    blending : fade,
+    doubleSided : true,
+    depthWrite : false,
+    transparency : twoPassesTwoSides,
+    requires : [ uv0 ],
+    parameters : [
+        { type : float, name : opacity },
+        { type : sampler2d, name : engraving },
+        { type : float, name : engraved }
+    ]
+}
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        float mark = clamp(texture(materialParams_engraving, getUV0()).r*2.0,0.0,1.0)*materialParams.engraved;
+        float alpha = mix(materialParams.opacity, 0.65, mark);
+        material.baseColor = vec4(vec3(0.60,0.73,0.87)*alpha,alpha);
+        material.metallic = 0.0;
+        material.roughness = 0.065;
+        material.reflectance = 0.25;
+        material.clearCoat = 0.3;
+        material.clearCoatRoughness = 0.1;
+        material.emissive = vec4(vec3(0.15,0.20,0.28)*mark,0.0);
+    }
+}

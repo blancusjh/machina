@@ -1,0 +1,56 @@
+#!/bin/zsh
+set -eu
+
+machina_directory=${0:A:h}
+machina_action=${1:-view}
+if (( $# )); then shift; fi
+
+case "$machina_action" in
+    help|--help|-h)
+        cat <<'USAGE'
+Usage: machina [view|simulate|check|help] [options]
+
+  view       Launch the native Filament window (default).
+  simulate   Run the Antikythera example without graphics; write CSV to stdout.
+  check      Audit the example’s physical volumes and their swept mechanical evolution.
+  help       Show this help.
+
+Examples:
+  ./machina view
+  ./machina view --view gearing
+  ./machina view --view front --finish crystal
+  ./machina simulate > motion.csv
+  ./machina simulate --demo > compound.csv
+  ./machina check --duration 10 --physics-hz 240
+
+Use "machina view --help", "machina simulate --help" or "machina check --help" for program options.
+USAGE
+        exit 0
+        ;;
+    view)
+        machina_binary="$machina_directory/build/mechanics_viewer"
+        ;;
+    simulate)
+        machina_binary="$machina_directory/build/mechanics_demo"
+        if [[ ! -x "$machina_binary" && -x "$machina_directory/build-core/mechanics_demo" ]]; then
+            machina_binary="$machina_directory/build-core/mechanics_demo"
+        fi
+        ;;
+    check)
+        machina_binary="$machina_directory/build/mechanics_check_solids"
+        if [[ ! -x "$machina_binary" && -x "$machina_directory/build-core/mechanics_check_solids" ]]; then
+            machina_binary="$machina_directory/build-core/mechanics_check_solids"
+        fi
+        ;;
+    *)
+        print -u2 "Unknown command: $machina_action. Use ./machina --help."
+        exit 2
+        ;;
+esac
+
+if [[ ! -x "$machina_binary" ]]; then
+    print -u2 "Antikythera example executable missing: $machina_binary"
+    print -u2 "Build in $machina_directory with: cmake --preset desktop && cmake --build --preset desktop"
+    exit 1
+fi
+exec "$machina_binary" "$@"

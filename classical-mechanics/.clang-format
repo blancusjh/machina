@@ -1,0 +1,28 @@
+# One blank line separates logical steps and include groups.
+# Includes and namespaces use one blank line; function definitions use two.
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+SpaceBeforeAssignmentOperators: true
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Empty
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<(algorithm|array|atomic|bit|cassert|cctype|cerrno|chrono|cmath|compare|complex|concepts|condition_variable|cstddef|cstdint|cstdio|cstdlib|cstring|deque|exception|filesystem|fstream|functional|future|iomanip|ios|iostream|istream|iterator|limits|list|map|memory|mutex|new|numbers|numeric|optional|ostream|queue|random|ranges|regex|set|span|sstream|stack|stdexcept|string|string_view|thread|tuple|type_traits|unordered_map|unordered_set|utility|variant|vector)>$'
+    Priority: 1
+  - Regex: '^<(mechanics|antikythera)/'
+    Priority: 3
+  - Regex: '^<'
+    Priority: 2
+  - Regex: '^"'
+    Priority: 4
+ReflowComments: Never
+FixNamespaceComments: false
+SortUsingDeclarations: Never
+SeparateDefinitionBlocks: Leave
+EmptyLineBeforeAccessModifier: Always
+MaxEmptyLinesToKeep: 2

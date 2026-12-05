@@ -1,0 +1,8 @@
+/build*/
+/.deps/
+/output/
+/__pycache__/
+*.pyc
+imgui.ini
+/.cache/
+.DS_Store
